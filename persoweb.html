@@ -1,0 +1,277 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<title>SDIHS</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    width: 100%;
+    min-width: 900px;
+    font-family: "Times New Roman", serif;
+    background-color: white;
+}
+
+/* HEADER */
+
+header, footer {
+    background-color: maroon;
+    color: white;
+    text-align: center;
+    padding: 12px;
+}
+
+header h1, header h3, header p {
+    margin: 5px;
+}
+
+/* NAVBAR */
+
+.navbar {
+    background-color: maroon;
+    width: 100%;
+}
+
+.navbar ul {
+    display: flex;
+    flex-direction: row;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.navbar li {
+    position: relative;
+}
+
+.navbar a {
+    display: block;
+    color: white;
+    padding: 14px 20px;
+    text-decoration: none;
+}
+
+.navbar a:hover {
+    background-color: red;
+}
+
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: maroon;
+    min-width: 150px;
+    z-index: 2;
+}
+
+.dropdown-content a {
+    padding: 12px 15px;
+}
+
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* LANDSCAPE LAYOUT */
+
+.container {
+    display: flex;
+    flex-direction: row;
+    width: 100%;
+    min-height: 550px;
+}
+
+/* SIDEBAR */
+
+nav.sidebar {
+    width: 200px;
+    flex-shrink: 0;
+    background-color: #e6e6e6;
+    padding: 15px;
+}
+
+nav.sidebar ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+nav.sidebar li {
+    margin-bottom: 12px;
+}
+
+nav.sidebar a {
+    display: block;
+    color: black;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav.sidebar a:hover {
+    background-color: red;
+    color: white;
+}
+
+/* MAIN CONTENT */
+
+main {
+    flex: 1;
+    min-width: 700px;
+    padding: 30px 40px;
+}
+
+main section {
+    display: none;
+}
+
+main section:first-child {
+    display: block;
+}
+
+main section:target {
+    display: block;
+}
+
+main:has(section:target) section:first-child {
+    display: none;
+}
+
+/* FOOTER */
+
+footer {
+    width: 100%;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SDIHS</h1>
+    <h3>Santo Domingo Integrated High School</h3>
+    <p>Brgy. Santo Domingo, Santa Rosa City, Laguna</p>
+</header>
+
+<div class="navbar">
+<ul>
+    <li><a href="#home">Home</a></li>
+
+    <li class="dropdown">
+        <a href="#">Term 1</a>
+        <div class="dropdown-content">
+            <a href="#">Visual Arts</a>
+        </div>
+    </li>
+
+    <li class="dropdown">
+        <a href="#">Term 2</a>
+        <div class="dropdown-content">
+            <a href="Activity1.html">Activity 1</a>
+            <a href="Activity2.html">Activity 2</a>
+            <a href="Activity3.html">Activity 3</a>
+            <a href="Activity4.html">Activity 4</a>
+            <a href="Activity5&6.html">Activity 5&6</a>
+            <a href="Activity7.html">Activity 7</a>
+            <a href="Activity8.html">Activity 8</a>
+            <a href="Activity9.html">Activity 9</a>
+            <a href="alignment.html">Activity 10</a>
+            <a href="animation.html">Activity 11</a>
+        </div>
+    </li>
+
+    <li class="dropdown">
+        <a href="#">Term 3</a>
+        <div class="dropdown-content">
+            <a href="#">Goodbye</a>
+        </div>
+    </li>
+
+    <li><a href="#">About</a></li>
+</ul>
+</div>
+
+<div class="container">
+
+<nav class="sidebar">
+<ul>
+    <li><a href="#mission">Mission</a></li>
+    <li><a href="#vision">Vision</a></li>
+    <li><a href="#core">Core Values</a></li>
+    <li><a href="#philo">Philosophy</a></li>
+</ul>
+</nav>
+
+<main>
+
+<section id="home">
+    <h2>Welcome SDIHS!</h2>
+    <p>Batang Santo likas na mabait, matalino, at aktibo!</p>
+    <p>School for talented students.</p>
+    <p>10-Kanlaon</p>
+</section>
+
+<section id="mission">
+    <h2>Mission</h2>
+
+    <p><b>To protect and promote the right of every Filipino</b>
+    to quality, equitable, culture-based, and complete basic education where:</p>
+
+    <p>Students learn in a child-friendly, gender sensitive, safe and motivating environment.</p>
+
+    <p>Teachers facilitate learning and constantly nurture every learner.</p>
+
+    <p>Administrators and staff, as stewards of the institution, ensure an enabling and supportive environment for effective learning to happen.</p>
+
+    <p>Family, community and other stakeholders are actively engaged and share responsibility for developing lifelong learners.</p>
+</section>
+
+<section id="vision">
+    <h2>Vision</h2>
+
+    <p>We dream of Filipinos <b>who passionately love their country</b>
+    and whose competencies and values enable them to realize their full potential and contribute meaningfully to building the nation.</p>
+
+    <p>As a learner-centered public institution, the Department of Education continuously improves itself to better serve its stakeholders.</p>
+</section>
+
+<section id="core">
+    <h2>Core Values</h2>
+
+    <p><b>Maka-Diyos</b></p>
+    <p><b>Maka-tao</b></p>
+    <p><b>Makakalikasan</b></p>
+    <p><b>Makabansa</b></p>
+</section>
+
+<section id="philo">
+    <h2>Philosophy</h2>
+
+    <p><b>The philosophies shape the principles that guide teaching and learning in the Philippines' education system.</b></p>
+
+    <p><i>Perennialism</i></p>
+    <p><i>Progressivism</i></p>
+    <p><i>Reconstructionism</i></p>
+    <p><i>Existentialism</i></p>
+    <p><i>Pragmatism</i></p>
+    <p><i>Rationalism</i></p>
+    <p><i>Utilitarianism</i></p>
+    <p><i>Empiricism</i></p>
+</section>
+
+</main>
+</div>
+
+<footer>
+    <p>&copy; Shyne Malaga - 10-Kanlaon</p>
+</footer>
+
+</body>
+</html>
